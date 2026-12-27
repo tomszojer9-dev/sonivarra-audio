@@ -1,0 +1,1 @@
+"use strict";const s=document.querySelector("#site-language");s.addEventListener("change",()=>{const l=s.value;try{localStorage.setItem("sonivarra-language",l)}catch(e){} location.href=(l==="hu"?"/sonivarra-audio/":"/sonivarra-audio/"+l+"/")+"plugins/"+document.body.dataset.productPage+"/";});

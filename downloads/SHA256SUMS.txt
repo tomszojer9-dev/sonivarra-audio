@@ -1,0 +1,12 @@
+4e0b3a56a2818e92da4ca462d5b03502df96afd9e1a77fe0f33e3e7f57709e55  Sonivarra-DNA-v1.0-Linux-x64.zip
+8411cebe8897c78677f03338bf49fd5d0d2ae14692516454e94e1022b973a5b6  Sonivarra-DNA-v1.0-Windows-x64.zip
+6d64fc34003a63a04ba07dedc59eaebec0edfd21bccbc6ba40e248e61eb0521a  Sonivarra-Mutaryx-v1.0-Linux-x64.zip
+cfc342ae68dcbf4f64c97c33b1becda75a79911ccd7be71b4c2704e780661bf9  Sonivarra-Mutaryx-v1.0-Windows-x64.zip
+1a63123cfb35b520efe7274b0886998c1dcfebc19cb4530180c06fb9f3aa82cb  Sonivarra-Perculyx-v1.0-Linux-x64.zip
+e8df5bfa523259749eb04503b494323f1e35ed244e1fa11c768248368c4f4cfd  Sonivarra-Perculyx-v1.0-Windows-x64.zip
+373b015bb431eccb55931c75d1827272d2fb1582e642aad3af1fbdc264f59c7e  Sonivarra-Prism-v1.0-Linux-x64.zip
+7105f8cc5d14ac11e0b357db1aeb851b9bb08ae1113c4a105bdd13ce7a5b7d5d  Sonivarra-Prism-v1.0-Windows-x64.zip
+2bd495e5bb96e5f3eb79c74f07b27045df67e427e0d72133e6f12b22ffb58cdc  Sonivarra-Synth-v1.0-Linux-x64.zip
+97ce11f6f98fbac1265cb59c63e885bde748b3d6fb4a81c3510b46fdcd602c30  Sonivarra-Synth-v1.0-Windows-x64.zip
+c9286ad20855b346b2d7e66047632a9525068f638e89ea8d7f9186ae86aebe3f  Sonivarra-Vortexa-v1.0-Linux-x64.zip
+95ea9e8aa959a3de40fe3d83e2a3237624d3e860d96cdf75b2cc965bb83c3799  Sonivarra-Vortexa-v1.0-Windows-x64.zip

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tomszojer9-dev.github.io/sonivarra-audio/sitemap.xml
