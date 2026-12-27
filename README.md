@@ -4,7 +4,7 @@
 
 Sonivarra Audio is an independent, AI-assisted plugin project led and tested by Károly. Our goal is to make creative music-production tools accessible without a purchase, subscription or trial.
 
-[Official website & downloads](https://sonivarra-audio.heartycupcake8.chatgpt.site/en/) · [Video demonstrations](https://www.youtube.com/@SonivarraAudio/videos) · [GitHub releases](https://github.com/tomszojer9-dev/sonivarra-audio/releases) · [Feedback and bug reports](https://github.com/tomszojer9-dev/sonivarra-audio/issues)
+[Official website & downloads](https://sonivarra-audio.heartycupcake8.chatgpt.site/en/) · [Independent backup website (GitHub Pages)](https://tomszojer9-dev.github.io/sonivarra-audio/en/) · [Video demonstrations](https://www.youtube.com/@SonivarraAudio/videos) · [GitHub releases](https://github.com/tomszojer9-dev/sonivarra-audio/releases) · [Feedback and bug reports](https://github.com/tomszojer9-dev/sonivarra-audio/issues)
 
 ## Six plugins, one family
 
